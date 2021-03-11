@@ -1,5 +1,5 @@
 Welcome to the oneclick-ionic-ui wiki!<br>
-#Initial setup 
+# Initial setup 
 This will help ensure a developer has all the NPM packages necessary to create a new project or start a new project.
 
 ## Install NodeJs 
