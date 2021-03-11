@@ -1,6 +1,6 @@
 Welcome to the oneclick-ionic-ui wiki!<br>
 # Initial setup 
-This will help ensure a developer has all the NPM packages necessary to create a new project or start a new project.
+This will help ensure a developer has all the npm packages necessary to create a new project or start a new project.
 
 ## Install NodeJs 
 Test if you already have NodeJs by running <br>
@@ -8,11 +8,10 @@ Test if you already have NodeJs by running <br>
 
 At the time of writing you should have at least `v6.9.2`(current working version `v8.17.0` as of 2021/03/11). If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/).
 
-If you NodeJs is out of date then run the following:
+If you NodeJs is out of date then check the [Install NVM Section](#optional-install-nvm) for details on installing a version manager for Node.
 
-`npm cache clean -f` <br>
-`sudo npm install -g n` <br>
-If NPM is not installed follow the instructions below then update node and npm again to ensure you are on the latest version.
+
+If npm is not installed follow the instructions below then update NodeJs and npm again to ensure you are on the latest version.
 
 ## Install Node Package Manager (NPM)
 Test if you already have npm by running:
@@ -23,7 +22,7 @@ If npm is out of date run:
 
 ```npm install npm -g```
 
-Note that as of Node version 0.6.2, NPM comes bundled with Node, so if you don't have npm installed, check your Node version.
+Note that as of NodeJs version 0.6.2, npm comes bundled with NodeJs, so if you don't have npm installed, check your NodeJs version.
 
 ### Optional: Install NVM
 If you have multiple projects running varying versions of Node already, then installing a Node Version Manager maybe useful. See below for links:
