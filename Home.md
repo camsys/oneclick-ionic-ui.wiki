@@ -1,4 +1,4 @@
-Welcome to the oneclick-oinic-lynx-ui wiki!<br>
+Welcome to the oneclick-ionic-ui wiki!<br>
 #Initial setup 
 This will help ensure a developer has all the NPM packages necessary to create a new project or start a new project.
 
@@ -35,7 +35,7 @@ If Cordova is out of date or not installed run <br>
 ## Install Ionic
 Test if you already have Ionic by running <br>
 `ionic -v`<br>
-At the time of writing you should have at least `2.1.18`(current version `v3.19.0`)<br> 
+At the time of writing you should have at least `2.1.18`(current version `v5.4.16` as of 2021/03/11)<br> 
 If Ionic is out of date or not installed run <br>
 `npm install -g ionic` or `sudo npm install -g ionic`
 
@@ -47,8 +47,9 @@ Run in the browser: <br>
 `ionic serve`<br>
 **BE SURE TO ALWAYS RUN THE SERVER WHILE TRYING TO TEST THE EMULATORS OR THEY WON'T RENDER ANYTHING**
 
+***FIXME:*** Emulation instructions out of date (wilsonj806 2021/03/11)
 Quick run on an emulator with logged resulst to the console:<br>
-`ionic emulate cordova [platform] -l -c` ios, android, 
+`ionic cordova emulate [platform] -l -c` ios, android, 
 
 Run on a device or simulator:<br>
 `ionic cordova run ios`<br>
