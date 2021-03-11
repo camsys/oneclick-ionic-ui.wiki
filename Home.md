@@ -4,7 +4,9 @@ This will help ensure a developer has all the npm packages necessary to create a
 
 ## Install NodeJs 
 Test if you already have NodeJs by running <br>
-```node -v```
+```
+node -v
+```
 
 At the time of writing you should have at least `v6.9.2`(current working version `v8.17.0` as of 2021/03/11). If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/).
 
@@ -16,11 +18,16 @@ If npm is not installed follow the instructions below then update NodeJs and npm
 ## Install Node Package Manager (NPM)
 Test if you already have npm by running:
 
-```npm -v```<br>
+```
+npm -v
+```
+
 At the time of writing you should have at least `3.10.9` (current version `v3.10.10`).
 If npm is out of date run:
 
-```npm install npm -g```
+```
+npm install npm -g
+```
 
 Note that as of NodeJs version 0.6.2, npm comes bundled with NodeJs, so if you don't have npm installed, check your NodeJs version.
 
@@ -31,13 +38,17 @@ If you have multiple projects running varying versions of Node already, then ins
 
 ## Install Apache Cordova
 Test if you already have Cordova by running <br>
-`cordova -v`<br>
+```
+cordova -v
+```
 At the time of writing you should have at least `6.4.0` (current version `v8.0.0`). If Cordova is out of date or not installed run:
 `npm install -g cordova` or `sudo npm install -g cordova`
 
 ## Install Ionic
 Test if you already have Ionic by running <br>
-`ionic -v`<br>
+```
+ionic -v
+```
 At the time of writing you should have at least `2.1.18`(current version `v5.4.16` as of 2021/03/11). If Ionic is out of date or not installed run:
 `npm install -g ionic` or `sudo npm install -g ionic`
 
@@ -50,7 +61,9 @@ This should auto-generate or auto-update the package-lock.json so if it doesn't 
 
 ## Running the application
 Run in the browser: <br>
-`ionic serve`<br>
+```
+ionic serve
+```
 **BE SURE TO ALWAYS RUN THE SERVER WHILE TRYING TO TEST THE EMULATORS OR THEY WON'T RENDER ANYTHING**
 
 ***FIXME:*** Emulation instructions out of date (wilsonj806 2021/03/11)
