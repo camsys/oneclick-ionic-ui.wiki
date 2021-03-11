@@ -4,43 +4,50 @@ This will help ensure a developer has all the NPM packages necessary to create a
 
 ## Install NodeJs 
 Test if you already have NodeJs by running <br>
-`node -v`<br>
-At the time of writing you should have at least `v6.9.2`(current version `v6.15.1`)<br> 
-If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/) <br>
-If you NodeJs is out of date then run the following <br>
+```node -v```
+
+At the time of writing you should have at least `v6.9.2`(current working version `v8.17.0` as of 2021/03/11). If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/).
+
+If you NodeJs is out of date then run the following:
+
 `npm cache clean -f` <br>
 `sudo npm install -g n` <br>
 If NPM is not installed follow the instructions below then update node and npm again to ensure you are on the latest version.
+
+## Install Node Package Manager (NPM)
+Test if you already have npm by running:
+
+```npm -v```<br>
+At the time of writing you should have at least `3.10.9` (current version `v3.10.10`).
+If npm is out of date run:
+
+```npm install npm -g```
+
+Note that as of Node version 0.6.2, NPM comes bundled with Node, so if you don't have npm installed, check your Node version.
 
 ### Optional: Install NVM
 If you have multiple projects running varying versions of Node already, then installing a Node Version Manager maybe useful. See below for links:
 - [nvm-sh](https://github.com/nvm-sh/nvm)
 - [nvm-windows if you don't have WSL(Windows Subsystem for Linux)](https://github.com/coreybutler/nvm-windows)
 
-
-## Install Node Package Manager (NPM)
-Test if you already have npm by running <br>
-`npm -v`<br>
-At the time of writing you should have at least `3.10.9` (current version `v3.10.10`)<br>
-If npm is out of date or not installed run
-`npm install npm -g`
-
 ## Install Apache Cordova
 Test if you already have Cordova by running <br>
 `cordova -v`<br>
-At the time of writing you should have at least `6.4.0` (current version `v8.0.0`)<br>
-If Cordova is out of date or not installed run <br>
+At the time of writing you should have at least `6.4.0` (current version `v8.0.0`). If Cordova is out of date or not installed run:
 `npm install -g cordova` or `sudo npm install -g cordova`
 
 ## Install Ionic
 Test if you already have Ionic by running <br>
 `ionic -v`<br>
-At the time of writing you should have at least `2.1.18`(current version `v5.4.16` as of 2021/03/11)<br> 
-If Ionic is out of date or not installed run <br>
+At the time of writing you should have at least `2.1.18`(current version `v5.4.16` as of 2021/03/11). If Ionic is out of date or not installed run:
 `npm install -g ionic` or `sudo npm install -g ionic`
+
+Note: the `ionic` CLI package that we're using is the predecessor of @ionic/cli`. **Do not** install `@ionic/cli` as this will crash when you try to run the app.
 
 ## Install Other Dependencies
 Run `npm install`
+
+This should auto-generate or auto-update the package-lock.json so if it doesn't do that, then check the log of your terminal.
 
 ## Running the application
 Run in the browser: <br>
@@ -48,6 +55,7 @@ Run in the browser: <br>
 **BE SURE TO ALWAYS RUN THE SERVER WHILE TRYING TO TEST THE EMULATORS OR THEY WON'T RENDER ANYTHING**
 
 ***FIXME:*** Emulation instructions out of date (wilsonj806 2021/03/11)
+
 Quick run on an emulator with logged resulst to the console:<br>
 `ionic cordova emulate [platform] -l -c` ios, android, 
 
