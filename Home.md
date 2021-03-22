@@ -8,7 +8,7 @@ Test if you already have NodeJs by running <br>
 node -v
 ```
 
-At the time of writing you should have at least `v6.9.2`(current working version `v8.17.0` as of 2021/03/11). If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/).
+At the time of writing you should have at least `v6.9.2`(current working version `Node@10.13.0` as of 2021/03/22). If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/).
 
 If you NodeJs is out of date then check the [Install NVM Section](#optional-install-nvm) for details on installing a version manager for Node.
 
@@ -22,7 +22,7 @@ Test if you already have npm by running:
 npm -v
 ```
 
-At the time of writing you should have at least `3.10.9` (current version `v3.10.10`).
+At the time of writing you should have at least `3.10.9` (current version `npm@6.4.1`).
 If npm is out of date run:
 
 ```
@@ -41,8 +41,8 @@ Test if you already have Cordova by running <br>
 ```
 cordova -v
 ```
-At the time of writing you should have at least `6.4.0` (current version `v8.0.0`). If Cordova is out of date or not installed run:
-`npm install -g cordova` or `sudo npm install -g cordova`
+At the time of writing you should have at least `6.4.0`. If Cordova is out of date or not installed run:
+`npm install -g cordova@6.4.0` or `sudo npm install -g cordova`
 
 ## Install Ionic
 Test if you already have Ionic by running <br>
