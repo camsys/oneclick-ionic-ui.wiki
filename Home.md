@@ -42,7 +42,7 @@ Test if you already have Cordova by running <br>
 cordova -v
 ```
 At the time of writing you should have at least `6.4.0`. If Cordova is out of date or not installed run:
-`npm install -g cordova@6.4.0` or `sudo npm install -g cordova`
+`npm install -g cordova@6.4.0` or `sudo npm install -g cordova@6.4.0`
 
 ## Install Ionic
 Test if you already have Ionic by running <br>
@@ -67,6 +67,7 @@ ionic serve
 **BE SURE TO ALWAYS RUN THE SERVER WHILE TRYING TO TEST THE EMULATORS OR THEY WON'T RENDER ANYTHING**
 
 ***FIXME:*** Emulation instructions out of date (wilsonj806 2021/03/11)
+- this may require a newer version of NodeJS installed to work(tested with NodeJS@10.13.0 and it works)
 
 Quick run on an emulator with logged resulst to the console:<br>
 `ionic cordova emulate [platform] -l -c` ios, android, 
