@@ -15,15 +15,17 @@ Instructions correspond to deploy/qa.sh script.
 
 4. Update translations from QA database. Languages are client-specific. For 211Ride:
 
-`cd src/assets/i18n/`
-`curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=en&format=json" -o en.json`
-`curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=es&format=json" -o es.json`
-`curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=pt&format=json" -o pt.json`
-`curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=vi&format=json" -o vi.json`
-`curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=ht&format=json" -o ht.json`
-`curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=zh&format=json" -o zh.json`
-`curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=fa&format=json" -o fa.json`
-`cd ../../..`
+```
+cd src/assets/i18n/
+curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=en&format=json" -o en.json
+curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=es&format=json" -o es.json
+curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=pt&format=json" -o pt.json
+curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=vi&format=json" -o vi.json
+curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=ht&format=json" -o ht.json
+curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=zh&format=json" -o zh.json
+curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=fa&format=json" -o fa.json
+cd ../../..
+```
 
 5. Build.
 
@@ -48,15 +50,17 @@ Repeat earlier steps for QA.
 
 4. Update translations from Production database. Languages are client-specific. For 211Ride:
 
-`cd src/assets/i18n/`
-`curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=en&format=json" -o en.json`
-`curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=es&format=json" -o es.json`
-`curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=pt&format=json" -o pt.json`
-`curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=vi&format=json" -o vi.json`
-`curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=ht&format=json" -o ht.json`
-`curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=zh&format=json" -o zh.json`
-`curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=fa&format=json" -o fa.json`
-`cd ../../..`
+```
+cd src/assets/i18n/
+curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=en&format=json" -o en.json
+curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=es&format=json" -o es.json
+curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=pt&format=json" -o pt.json
+curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=vi&format=json" -o vi.json
+curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=ht&format=json" -o ht.json
+curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=zh&format=json" -o zh.json
+curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=fa&format=json" -o fa.json
+cd ../../..
+```
 
 5. Build.
 
