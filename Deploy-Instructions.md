@@ -1,19 +1,17 @@
 # Deploy Instructions
 ## For QA
 
-Instructions correspond to deploy/qa.sh script.
+Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-qa.sh script.
 
-1. Navigate to your local repo.
+1. **Navigate to your local repo**.
 
 `cd oneclick-ionic-ui`
 
-2. Configure AWS profile if not done previously. See [devops](https://github.com/camsys/oneclick-devops/tree/master/ieuw) for AWS credentials.
+2. **Configure AWS profile** if not done previously. See [devops](https://github.com/camsys/oneclick-devops/tree/master/ieuw) for AWS credentials.
 
 `aws configure --profile ieuw`
 
-3. Ensure app/environment.ts file is changed to environment.qa.ts. This contains the environment-specific configuration variables used by the application.
-
-4. Update translations from QA database. Languages are client-specific. For 211Ride:
+3. **Update translations** from QA database. Languages are client-specific. For 211Ride:
 
 ```
 cd src/assets/i18n/
@@ -27,28 +25,26 @@ curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=fa&format=js
 cd ../../..
 ```
 
-5. Build.
+4. Navigate to the client's deploy folder (for example `deploy/211ride`) and then **run the qa deploy** script:
 
-`ionic build`
+`./211ride-qa.sh`
 
-6. Deploy to S3.
+This script will **automatically** deploy to S3 as described here:
 
-`aws s3 sync ./www/ s3://ui-ieuw-qa --acl public-read --profile ieuw`
+DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl public-read --profile ieuw`
 
-7. Navigate to [site](http://ui-ieuw-qa.s3-us-west-1.amazonaws.com/index.html#/home) and smoke test.
+5. Navigate to qa site (for 211Ride, [site](http://ui-ieuw-qa.s3-us-west-1.amazonaws.com/index.html#/home)) and smoke test.
 
 * Plan a trip.
 * Check that back-end API calls are being made in Network tab.
 
 ## For Production
 
-Instructions correspond to deploy/prod.sh script.
+Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
 Repeat earlier steps for QA.
 
-3. Ensure app environment.ts file is changed to environment.prod.ts. This contains the environment-specific configuration variables used by the application.
-
-4. Update translations from Production database. Languages are client-specific. For 211Ride:
+3. **Update translations** from Production database. Languages are client-specific. For 211Ride:
 
 ```
 cd src/assets/i18n/
@@ -62,12 +58,12 @@ curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=fa&format=
 cd ../../..
 ```
 
-5. Build.
+4. Navigate to the client's deploy folder (for example `deploy/211ride`) and then **run the prod deploy** script:
 
-`ionic build`
+`./211ride-prod.sh`
 
-6. Deploy to S3.
+This script will **automatically** deploy to S3 as described here:
 
-`aws s3 sync ./www/ s3://www.211ride.org --acl public-read --profile ieuw`
+DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://www.211ride.org --acl public-read --profile ieuw`
 
-7. Navigate to [site](http://www.211ride.org/#/home) and smoke test.
+7. Navigate to production site (for 211Ride, [site](http://www.211ride.org/#/home)) and smoke test.
