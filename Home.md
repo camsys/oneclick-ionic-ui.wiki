@@ -50,5 +50,5 @@ For local development on your personal laptop, run the script from a command win
 ```
 ./211ride-local.sh
 ```
-This "local" script will configure the application for a dev environment (this can be changed if desired) and will automatically launch the command `ionic serve` to launch the application on a local web server.
+This "local" script will configure the application for a local environment (possibly a locally hosted backend API) and will automatically launch the command `ionic serve` to launch the application on a local web server.
 
