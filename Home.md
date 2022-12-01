@@ -2,7 +2,7 @@ Welcome to the oneclick-ionic-ui wiki!<br>
 # Initial setup 
 This will help ensure a developer has all the npm packages necessary to create a new project or start a new project.
 
-Currently the updated code is on branch `ionic-update`.  This is temporary until it can be merged into develop.
+Currently the updated code is on branch `ionic-update`.  This is temporary until it can be merged into `develop`.
 
 ### Optional: Install NVM
 <b>STRONGLY RECOMMENDED!!</b>
