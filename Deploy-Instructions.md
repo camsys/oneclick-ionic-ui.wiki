@@ -13,7 +13,7 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-qa.sh script.
 
 3. Update version in the deploy/version.ts file.
 
-4. **TODO:** add instructions about committing the version.ts change to git and also merging to qa branch.
+4. **TODO:** _add instructions about committing the version.ts change to git and also merging to qa branch._
 
 5. **Update translations** from QA database. Languages are client-specific. For 211Ride:
 
@@ -43,6 +43,8 @@ DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl pu
 * Check that back-end API calls are being made in Network tab.
 
 ## For Production
+
+**TODO** _Need to add better instructions about getting code from correct git branch. Probably need to improve translations steps as well_
 
 Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
