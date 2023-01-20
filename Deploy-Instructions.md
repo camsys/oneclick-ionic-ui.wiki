@@ -18,7 +18,7 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-qa.sh script.
 5. **Update translations** from QA database. Languages are client-specific. For 211Ride:
 
 ```
-cd src/assets/i18n/
+cd deploy/211ride/assets/i18n/
 curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=en&format=json" -o en.json
 curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=es&format=json" -o es.json
 curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=pt&format=json" -o pt.json
