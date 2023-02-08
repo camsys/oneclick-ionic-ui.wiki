@@ -50,3 +50,6 @@ For local development on your personal laptop, run the script from a command win
 ```
 This "local" script will configure the application for a local environment (possibly a locally hosted backend API) and will automatically launch the command `ionic serve` to launch the application on a local web server.
 
+## Adding new localization keys
+This application uses i18n localization.  Sometimes, a new key must be added to support a new feature or to change an existing piece of functionality.  When a new key is required, a "json migration" file must be created in the `deploy\i18n-migrations` folder.  This file should contain json with the new key-value pairs.  To immediately see the results on your local deployment, those new pairs can be added to the en.json file for each client but the formal dev, qa, prod deployment steps here will describe the process for including them for those environments.
+
