@@ -11,6 +11,11 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-qa.sh script.
 
 `aws configure --profile ieuw`
 
+3. If this is the first deployment of a new version use these steps: 
+* Update version number found in the `deploy/version.ts` file
+
+3. Upload any migration json files to the target server.  These files are found
+
 3. **Update translations** from QA database. Languages are client-specific. For 211Ride:
 
 ```
