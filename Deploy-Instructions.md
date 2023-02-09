@@ -21,7 +21,7 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-ENV.sh script.
    If this is not the first deployment of a new version, perform these steps:
      * Switch to the `release/X.X.X` branch you are deploying
 
-4. **Upload any translation key migration json files** to the target OCC server.  These files are found in `deploy/i18n-migrations`.  The new migration file should have the version that matches the version you are deploying.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function for each of the new keys.  Check the migration file to get the name in order to find it easily.
+4. **Upload any translation key migration json files** to the target OCC server.  These files are found in `deploy/i18n-migrations`.  All files since the last deployment to your target should be uploaded.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function on the page for each of the new keys.  Check the migration file to get the name in order to find it easily.
 
 5. **Update translation json files** from target OCC server database. Languages are client-specific. A script that runs this update can be found at `deploy/CLIENTNAME/assets/i118n/_locale-CLIENTNAME-ENV.sh`.  Use the script for the environment to which you are deploying.
 
@@ -65,7 +65,7 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
 3. Switch to the `release/X.X.X` branch you are deploying.
 
-4. Upload any translation key migration json files to the target OCC server.  These files are found in `deploy/i18n-migrations`.  All files since the last deployment to your target should be uploaded.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function for each of the new keys.  Check the migration file to get the name in order to find it easily.
+4. Upload any translation key migration json files to the target OCC server.  These files are found in `deploy/i18n-migrations`.  All files since the last deployment to your target should be uploaded.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function on the page for each of the new keys.  Check the migration file to get the name in order to find it easily.
 
 5. **Update translations** from Production database. Languages are client-specific. A script that runs this update can be found at `deploy/CLIENTNAME/assets/i118n/_locale-CLIENTNAME-prod.sh`.
 
