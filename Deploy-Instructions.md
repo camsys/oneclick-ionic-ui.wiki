@@ -7,10 +7,11 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-ENV.sh script.
 
 `cd oneclick-ionic-ui`
 
-2. **Configure AWS profile** if not done previously. See [devops](https://github.com/camsys/oneclick-devops/tree/master/ieuw) for AWS credentials.
+2. **Configure AWS profile** if not done previously. See [devops](https://github.com/camsys/oneclick-devops/tree/master/CLIENTNAME) for AWS credentials.
 
 `aws configure --profile ieuw`
 
+3. Update git branches if necessary and check out correct branch
 If this is the first deployment of a new version, perform these steps: 
 * Update version number found in the `deploy/version.ts` file
 * Create a new branch `release/X.X.X` and check it out
@@ -19,9 +20,9 @@ If this is the first deployment of a new version, perform these steps:
 If this is not the first deployment of a new version, perform these steps:
 * Switch to the `release/X.X.X` branch you are deploying
 
-3. Upload any translation key migration json files to the target OCC server.  These files are found in `deploy/i18n-migrations`.  The new migration file should have the version that matches the version you are deploying.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function for each of the new keys.  Check the migration file to get the name in order to find it easily.
+4. **Upload any translation key migration json files** to the target OCC server.  These files are found in `deploy/i18n-migrations`.  The new migration file should have the version that matches the version you are deploying.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function for each of the new keys.  Check the migration file to get the name in order to find it easily.
 
-3. **Update translations** from QA database. Languages are client-specific. A script that runs this update can be found at `deploy/CLIENTNAME/assets/i118n/_locale-CLIENTNAME-ENV.sh`.  Use the script for the environment to which you are deploying.
+5. **Update translation json files** from target OCC server database. Languages are client-specific. A script that runs this update can be found at `deploy/CLIENTNAME/assets/i118n/_locale-CLIENTNAME-ENV.sh`.  Use the script for the environment to which you are deploying.
 
 Here are some examples of the lines in that script for reference:
 ```
@@ -36,7 +37,7 @@ curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=fa&format=js
 cd ../../..
 ```
 
-4. Navigate to the client's deploy folder at `deploy/CLIENTNAME` and then **run the qa or dev deploy** script:
+6. Navigate to the client's deploy folder at `deploy/CLIENTNAME` and then **run the qa or dev deploy** script:
 
 `./CLIENTNAME-ENV.sh`
 
@@ -44,7 +45,7 @@ This script will **automatically** deploy to S3 as described here:
 
 DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl public-read --profile ieuw`
 
-5. Navigate to qa or dev site (for 211Ride, [site](http://ui-ieuw-qa.s3-us-west-1.amazonaws.com/index.html#/home)) and smoke test.
+7. Navigate to qa or dev site (for 211Ride, [site](http://ui-ieuw-qa.s3-us-west-1.amazonaws.com/index.html#/home)) and smoke test.
 
 * Plan a trip.
 * Check that back-end API calls are being made in Network tab.
@@ -53,23 +54,21 @@ DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl pu
 
 Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
-Repeat earlier steps for QA.
+1. **Configure AWS profile** if not done previously. See [devops](https://github.com/camsys/oneclick-devops/tree/master/CLIENTNAME) for AWS credentials.
 
-3. **Update translations** from Production database. Languages are client-specific. For 211Ride:
+`aws configure --profile ieuw`
 
-```
-cd src/assets/i18n/
-curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=en&format=json" -o en.json
-curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=es&format=json" -o es.json
-curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=pt&format=json" -o pt.json
-curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=vi&format=json" -o vi.json
-curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=ht&format=json" -o ht.json
-curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=zh&format=json" -o zh.json
-curl "http://occ-ieuw-prod.herokuapp.com/api/v1/translations/all?lang=fa&format=json" -o fa.json
-cd ../../..
-```
+2. **Navigate to your local repo**.
 
-4. Navigate to the client's deploy folder (for example `deploy/211ride`) and then **run the prod deploy** script:
+`cd oneclick-ionic-ui`
+
+3. Switch to the `release/X.X.X` branch you are deploying.
+
+4. Upload any translation key migration json files to the target OCC server.  These files are found in `deploy/i18n-migrations`.  All files since the last deployment to your target should be uploaded.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function for each of the new keys.  Check the migration file to get the name in order to find it easily.
+
+5. **Update translations** from Production database. Languages are client-specific. A script that runs this update can be found at `deploy/CLIENTNAME/assets/i118n/_locale-CLIENTNAME-prod.sh`.
+
+6. Navigate to the client's deploy folder (for example `deploy/211ride`) and then **run the prod deploy** script:
 
 `./211ride-prod.sh`
 
