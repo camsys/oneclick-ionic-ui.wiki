@@ -15,7 +15,7 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-ENV.sh script.
 
    If this is the first deployment of a new version, perform these steps: 
      * Update version number found in the `deploy/version.ts` file
-     * Create a new branch `release/X.X.X` and check it out
+     * Create a new branch from `develop` called `release/X.X.X` and check it out
      * Commit the changes to `deploy\version.ts` to the new release branch 
 
    If this is not the first deployment of a new version, perform these steps:
