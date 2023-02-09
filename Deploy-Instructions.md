@@ -1,7 +1,7 @@
 # Deploy Instructions
 ## For QA or DEV
 
-Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-qa.sh script.
+Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-ENV.sh script.
 
 1. **Navigate to your local repo**.
 
