@@ -1,4 +1,3 @@
-# Deploy Instructions
 ## For QA or DEV
 
 Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-ENV.sh script.
