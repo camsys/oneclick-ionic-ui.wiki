@@ -12,13 +12,14 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-ENV.sh script.
 `aws configure --profile ieuw`
 
 3. Update git branches if necessary and check out correct branch
-If this is the first deployment of a new version, perform these steps: 
-* Update version number found in the `deploy/version.ts` file
-* Create a new branch `release/X.X.X` and check it out
-* Commit the changes to `deploy\version.ts` to the new release branch 
 
-If this is not the first deployment of a new version, perform these steps:
-* Switch to the `release/X.X.X` branch you are deploying
+   If this is the first deployment of a new version, perform these steps: 
+     * Update version number found in the `deploy/version.ts` file
+     * Create a new branch `release/X.X.X` and check it out
+     * Commit the changes to `deploy\version.ts` to the new release branch 
+
+   If this is not the first deployment of a new version, perform these steps:
+     * Switch to the `release/X.X.X` branch you are deploying
 
 4. **Upload any translation key migration json files** to the target OCC server.  These files are found in `deploy/i18n-migrations`.  The new migration file should have the version that matches the version you are deploying.  They are uploaded on the admin console translations page.  Use the JSON import feature for 'EN' at the bottom of the page.  Once the new keys are imported, run the auto-translate function for each of the new keys.  Check the migration file to get the name in order to find it easily.
 
