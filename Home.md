@@ -50,6 +50,9 @@ For local development on your personal laptop, run the script from a command win
 ```
 This "local" script will configure the application for a local environment (possibly a locally hosted backend API) and will automatically launch the command `ionic serve` to launch the application on a local web server.
 
-## Adding new localization keys
+# Adding new localization keys
 This application uses i18n localization.  Sometimes, a new key must be added to support a new feature or to change an existing piece of functionality.  When a new key is required, a "json migration" file must be created in the `deploy\i18n-migrations` folder.  This file should contain json with the new key-value pairs.  To immediately see the results on your local deployment, those new pairs can be added to the en.json file for each client but the formal dev, qa, prod deployment steps [here](https://github.com/camsys/oneclick-ionic-ui/wiki/Deploy-Instructions) will describe the process for including them for those environments.
+
+# Git Process
+Every feature will use its own feature branch.  When a feature branch is merged into develop, the version number should be increased.  The merge should squash the commits from the feature branch and include a 'release notes worthy' commit message. When a small feature or bug is fixed in a single commit, it can be committed directly to the develop branch but should also increase the version number. The major number should be increase when a major overhaul or breaking change is introduced.  The minor number should be updated with each new feature or large bug fix.  The patch number should be increased for small items or bug fixes.
 
