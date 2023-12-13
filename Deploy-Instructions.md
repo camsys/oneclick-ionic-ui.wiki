@@ -76,4 +76,13 @@ This script will **automatically** deploy to S3 as described here:
 
 DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://www.211ride.org --acl public-read --cache-control no-cache --profile ieuw`
 
-9. Navigate to production site (for 211Ride, [site](http://www.211ride.org/#/home)) and smoke test.
+9. Clear CloudFront on AWS.
+
+* Click on CloudFront service (can access via the Services menu)
+* Click on ID for the correct production domain.  If CloudFront does not list one, then you are finished as CloudFront is not used for this client.
+* Click on Invalidations tab
+* Click on Create invalidation button
+* Type: **/*** in the object path box and then click on Create invalidation.
+* Wait for the invalidation to complete or you may inadvertently cancel it.
+
+10. Navigate to production site (for 211Ride, [site](http://www.211ride.org/#/home)) and smoke test.
