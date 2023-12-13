@@ -38,8 +38,16 @@ cd ../../..
 This script will **automatically** deploy to S3 as described here:
 
 DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl public-read --cache-control no-cache --profile ieuw`
+7. Clear CloudFront on AWS.
 
-7. Navigate to qa or dev site (for 211Ride, [site](http://ui-ieuw-qa.s3-us-west-1.amazonaws.com/index.html#/home)) and smoke test.
+* Click on CloudFront service (can access via the Services menu)
+* Click on ID for the correct qa domain.  If CloudFront does not list one, then you are finished as CloudFront is not used for this deployment.
+* Click on Invalidations tab
+* Click on Create invalidation button
+* Type: **/*** in the object path box and then click on Create invalidation.
+* Wait for the invalidation to complete or you may inadvertently cancel it.
+
+8. Navigate to qa or dev site (for 211Ride, [site](http://ui-ieuw-qa.s3-us-west-1.amazonaws.com/index.html#/home)) and smoke test.
 
 * Plan a trip.
 * Check that back-end API calls are being made in Network tab.
