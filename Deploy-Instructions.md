@@ -37,7 +37,7 @@ cd ../../..
 
 This script will **automatically** deploy to S3 as described here:
 
-DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl public-read --profile ieuw`
+DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl public-read --cache-control no-cache --profile ieuw`
 
 7. Navigate to qa or dev site (for 211Ride, [site](http://ui-ieuw-qa.s3-us-west-1.amazonaws.com/index.html#/home)) and smoke test.
 
@@ -74,6 +74,6 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
 This script will **automatically** deploy to S3 as described here:
 
-DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://www.211ride.org --acl public-read --profile ieuw`
+DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://www.211ride.org --acl public-read --cache-control no-cache --profile ieuw`
 
 9. Navigate to production site (for 211Ride, [site](http://www.211ride.org/#/home)) and smoke test.
