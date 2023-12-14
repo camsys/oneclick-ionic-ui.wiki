@@ -72,7 +72,7 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
 6. Merge `release/X.X.X` branch into `master` branch
 
-7. Tag `master` branch with the X.X.X release number.
+7. Tag `master` branch with the X.X.X release number.  The best way to do this is to create a new release on GitHub and then create a new master branch tag as part of that.  You can enter release notes there as well.
 
 8. Merge `master` back into `develop` (this step will not be necessary if no commits were made directly to the release branch)
 
