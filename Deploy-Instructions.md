@@ -1,4 +1,4 @@
-Note, for 211Ride, we are currently deploying from the 211Ride branch since they are behind the other clients.
+Note, for 211Ride, we are currently deploying from the `211Ride` branch since they are behind the other clients.
 
 ## For QA or DEV
 
