@@ -38,6 +38,7 @@ cd ../../..
 This script will **automatically** deploy to S3 as described here:
 
 DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://ui-ieuw-qa --acl public-read --cache-control no-cache --profile ieuw`
+
 7. Clear CloudFront on AWS.
 
 * Click on CloudFront service (can access via the Services menu)
