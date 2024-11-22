@@ -83,7 +83,8 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
 This script will **automatically** deploy to S3 as described here:
 
-DO NOT RUN (included in script) `aws s3 sync ../../www/ s3://www.211ride.org --acl public-read --cache-control no-cache --profile ieuw`
+DO NOT RUN (included in script) `aws s3 cp --recursive ../../www/ s3://www.211ride.org --acl public-read --cache-control no-cache --profile ieuw`
+
 
 9. Clear CloudFront on AWS.
 
