@@ -17,9 +17,9 @@ Test if you already have NodeJs by running <br>
 node -v
 ```
 
-At the time of writing you should have at least `v14.15.4`(current working version `Node@18.12.1` as of 2022/11/30). If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/).
+At the time of writing you should have at least `v16.20.1`(current working version `Node@22.11.0` as of 2024/11/22). If that doesn't return a result [install NodeJS](https://nodejs.org/en/download/).
 
-<b>The current working version of Node (v18.x.x) will not work with Ionic 6!  You will need to install v14.x.x</b>
+<b>The current working version of Node (v18.x.x or higher) will not work with Ionic 8!  You will need to install v16.x.x</b>
 
 If you NodeJs is out of date then check the [Install NVM Section](#optional-install-nvm) for details on installing a version manager for Node.
 
@@ -31,7 +31,7 @@ Test if you already have Ionic by running <br>
 ```
 ionic -v
 ```
-At the time of writing you should have at least `6.20.1`(current version `v6.20.4` as of 2022/11/30). If Ionic is out of date or not installed run:
+At the time of writing you should have at least `7.1.1`(current version `v8.4.0` as of 2024/11/22). If Ionic is out of date or not installed run:
 `npm install -g @ionic/cli` or `sudo npm install -g @ionic/cli`
 
 ## Install Other Dependencies
@@ -42,11 +42,11 @@ Make sure you are currently using the correct version of Node in your command wi
 This should auto-generate or auto-update the package-lock.json so if it doesn't do that, then check the log of your terminal.
 
 ## Running the application
-There are deploy scripts set up to make running or deploying the application easy.  These scripts are individualized for each client that uses this UI.  Here I will use the 211Ride client as the example client.  Other clients include Hopelink.  The main `deploy` folder has subfolders (one for each client).
+There are deploy scripts set up to make running or deploying the application easy.  These scripts are individualized for each client that uses this UI.  Here I will use the Hopelink client as the example client.  Other clients include Livingston (finger-lakes).  The main `deploy` folder has subfolders (one for each client).
 
-For local development on your personal laptop, run the script from a command window after navigating to the desired client's configuration folder (for example `deploy/211ride`):
+For local development on your personal laptop, run the script from a command window after navigating to the desired client's configuration folder (for example `deploy/hopelink`):
 ```
-./211ride-local.sh
+./hopelink-local.sh
 ```
 This "local" script will configure the application for a local environment (possibly a locally hosted backend API) and will automatically launch the command `ionic serve` to launch the application on a local web server.
 
