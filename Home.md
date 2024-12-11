@@ -40,13 +40,15 @@ Make sure you are currently using the correct version of Node in your command wi
 This should auto-generate or auto-update the package-lock.json so if it doesn't do that, then check the log of your terminal.
 
 ## Running the application
-There are deploy scripts set up to make running or deploying the application easy.  These scripts are individualized for each client that uses this UI.  Here I will use the Hopelink client as the example client.  Other clients include Livingston (finger-lakes).  The main `deploy` folder has subfolders (one for each client).
+There are deploy scripts set up to make running or deploying the application easy.  These scripts are individualized for each client that uses this UI.  Here I will use the ExampleClient client as the example client.  The main `deploy` folder has subfolders (one for each client).
 
-For local development on your personal laptop, run the script from a command window after navigating to the desired client's configuration folder (for example `deploy/hopelink`):
+For local development on your personal laptop, run the script from a command window after navigating to the desired client's configuration folder (for example `deploy/example-client`):
 ```
-./hopelink-local.sh
+./example-client-local.sh
 ```
 This "local" script will configure the application for a local environment (possibly a locally hosted backend API) and will automatically launch the command `ionic serve` to launch the application on a local web server.
+
+The full deploy scripts with all values are now located in https://github.com/camsys/oneclick-ui-devops private repo.  In this repo, a sanitized example is included.
 
 # Adding new localization keys
 This application uses i18n localization.  Sometimes, a new key must be added to support a new feature or to change an existing piece of functionality.  When a new key is required, a "json migration" file must be created in the `deploy\i18n-migrations` folder.  This file should contain json with the new key-value pairs.  To immediately see the results on your local deployment, those new pairs can be added to the en.json file for each client but the formal dev, qa, prod deployment steps [here](https://github.com/camsys/oneclick-ionic-ui/wiki/Deploy-Instructions) will describe the process for including them for those environments.
