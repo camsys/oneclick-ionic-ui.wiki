@@ -1,3 +1,6 @@
+NOTE: The 1-click UI has diverged into two different versions so the traditional master, qa, develop branches are not being used.  The 2.X.X branches are for the version using Auth0 for authentication.  The 1.X.X branches are for the non-Auth0 authentication.  It is suggested that feature branches are used during development based on those production branches and then they can be merged in for the release.
+
+
 Note, for 211Ride, we are currently deploying from the `211Ride` branch since they are behind the other clients.
 
 ## For QA or DEV
