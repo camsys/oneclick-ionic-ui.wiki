@@ -34,7 +34,7 @@ curl "http://occ-ieuw-qa.herokuapp.com/api/v1/translations/all?lang=fa&format=js
 cd ../../..
 ```
 
-6. Navigate to the client's deploy folder at `deploy/CLIENTNAME` and then **run the qa or dev deploy** script:
+6. Navigate to the client's deploy folder (all clients can be found at the oneclick-ui-devops repo) at `deploy/CLIENTNAME` and then **run the qa or dev deploy** script:
 
 `./CLIENTNAME-ENV.sh`
 
