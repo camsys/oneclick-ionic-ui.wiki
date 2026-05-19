@@ -76,13 +76,9 @@ Instructions correspond to deploy/CLIENTNAME/CLIENTNAME-prod.sh script.
 
 5. **Update localization json files** from Production database. Languages are client-specific. Navigate to the client's deploy folder at `deploy/CLIENTNAME` Run `./_locale-CLIENTNAME-prod.sh`
 
-6. Merge `release/X.X.X` branch into `master` branch
+6. Tag `master` branch with the X.X.X release number.  The best way to do this is to create a new release on GitHub and then create a new master branch tag as part of that.  You can enter release notes there as well.
 
-7. Tag `master` branch with the X.X.X release number.  The best way to do this is to create a new release on GitHub and then create a new master branch tag as part of that.  You can enter release notes there as well.
-
-8. Merge `master` back into `develop` (this step will not be necessary if no commits were made directly to the release branch)
-
-8. Navigate to the client's deploy folder (for example `deploy/211ride`) and then **run the prod deploy** script:
+7. Navigate to the client's deploy folder (for example `deploy/211ride`) and then **run the prod deploy** script:
 
 `./211ride-prod.sh`
 
@@ -91,7 +87,7 @@ This script will **automatically** deploy to S3 as described here:
 DO NOT RUN (included in script) `aws s3 cp --recursive ../../www/ s3://www.211ride.org --acl public-read --cache-control no-cache --profile ieuw`
 
 
-9. Clear CloudFront on AWS.
+8. Clear CloudFront on AWS.
 
 * Click on CloudFront service (can access via the Services menu)
 * Click on ID for the correct production domain.  If CloudFront does not list one, then you are finished as CloudFront is not used for this client.
@@ -100,4 +96,4 @@ DO NOT RUN (included in script) `aws s3 cp --recursive ../../www/ s3://www.211ri
 * Type: **/*** in the object path box and then click on Create invalidation.
 * Wait for the invalidation to complete or you may inadvertently cancel it.
 
-10. Navigate to production site (for 211Ride, [site](http://www.211ride.org/#/home)) and smoke test.
+9. Navigate to production site (for 211Ride, [site](http://www.211ride.org/#/home)) and smoke test.
